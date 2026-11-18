@@ -1,47 +1,26 @@
+<p align="center">
+  <picture><img src="dsa-banner.svg" alt="DSA in C banner" width="100%"></picture>
+</p>
+
 # DSA in C
 
-Data Structures and Algorithms implemented in C.
+## ✦ About
 
-## Arrays
-- Array insertion.c
-- Array deletion.c
+My Data Structures and Algorithms learning journey in C. Code is added as I learn.
 
-## Searching
-- Linear search.c
-- Linear search + insert.c
-- Linear Search + Delete value.c
-- Binary search.c
-- Binary Search + Insert.c
-- Binary Search + Delete.c
+## ✦ Topics
 
-## Sorting
-- Bubble sort.c
-- Merge Sort.c
+<p align="center">
+  <picture><img src="dsa-topics.svg" alt="Arrays, Pointers, File handling, Recursion, Time complexity, Linear search, Binary search, Bubble sort, Selection sort, Insertion sort, Merge sort, Quick sort, Singly linked list, Doubly linked list, Stack, Queue, Priority queue, Hashing, Heap, Binary tree, Binary search tree, Tree traversal, BFS, DFS, Shortest path, Divide and conquer, Greedy, Dynamic programming, Backtracking" width="100%"></picture>
+</p>
 
-## Linked List
-- Linked list_Node.c
-- Insert_Doubly_Ll.c
-- Delete_Doubly_Ll.c
+## ✦ How to run.
 
-## Trees
-- Insert_Tree.c
-- Delete_Tree.c
-- BST_traverse_tree.c
-- Tree-inOrder.c
+```bash
+gcc "file_name.c" -o program
+./program
+```
 
-## Graphs
-- BFS_Graph.c
-- DFS_Graph.c
+## ✦ Author
 
-## Queue
-- Priority Queue.c
-
-## Run
-gcc FileName.c -o output
-./output
-
-## Pointer
-
-## Author
-
-[mdsadmaun-sami](https://github.com/mdsadmaun-sami)
+**Md. Sad Maun Sami** · [@mdsadmaun-sami](https://github.com/mdsadmaun-sami)
